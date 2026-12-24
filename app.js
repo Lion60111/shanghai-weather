@@ -136,7 +136,7 @@ $('reveal').onclick=()=>{paint('guessgrid',true);$('guess').disabled=true;$('rev
 tabs('denom',i=>$('fraction').innerHTML=i?'<b>37 / 109 ≈ 33.9%</b><br>109 个休息日，有 37 天适合外出。':'<b>37 / 106 ≈ 34.9%</b><br>从好天气里挑，约三分之一恰逢休息日。');
 function bars(id,vals,prefix,detailId){
  $(id).innerHTML=vals.map((v,i)=>'<button>'+v+'<i style="height:'+v*108/Math.max(...vals)+'px"></i>'+(prefix?String(prefix+i):i+1)+'</button>').join('');
- all('#'+id+' button').forEach((b,i)=>b.onclick=()=>{all('#'+id+' button').forEach(x=>x.classList.toggle('hot',x===b));$(detailId).textContent=(prefix?prefix+i+' 年 1—11 月':(i+1)+' 月')+'　'+vals[i]+' 个达标休息日'});$(id).children[prefix?10:9].click()
+ all('#'+id+' button').forEach((b,i)=>b.onclick=()=>{all('#'+id+' button').forEach(x=>x.classList.toggle('hot',x===b));$(detailId).textContent=(prefix?prefix+i+' 年 1—11 月':(i+1)+' 月')+'　'+vals[i]+' 天“好天气”恰逢休息日'});$(id).children[prefix?10:9].click()
 }
 bars('years',B.years.map(d=>d.count),2016,'ydetail');bars('byMonth',B.standard.monthly,0,'bdetail');
 all('.week').forEach(x=>x.innerHTML=week);
@@ -146,6 +146,6 @@ all('#walk button').forEach((b,i)=>b.onclick=()=>{all('#walk button').forEach(x=
 $('walkInfo').innerHTML='点选日期查看全部时段。<br>'+detail(walk.find(d=>d.date.endsWith('09-20')));
 tabs('temp',i=>{
  $('gap').innerHTML=[B.standard,B.relaxed].map((d,j)=>{let g=d.gaps.reduce((a,b)=>a.distance>b.distance?a:b),left=(Date.parse(g.start)-Date.parse('2026-06-01'))/86400000;return '<div style="opacity:'+(i===j?1:.62)+';margin-top:15px">'+md(g.start)+' — '+md(g.end)+'　'+g.distance+' 天<span class=track><i style="margin-left:'+pct(left/122)+';width:'+pct(g.distance/122)+'"></i></span></div>'}).join('');
- $('gapinfo').textContent=i?'41 个达标休息日。风雨标准不变，最长间隔缩短了 33 天，但仍要等 77 天。':'37 个达标休息日。最长一次相隔 110 天。'
+ $('gapinfo').textContent=i?'41 天“好天气”恰逢休息日。风雨标准不变，最长间隔缩短了 33 天，但仍要等 77 天。':'37 天“好天气”恰逢休息日。最长一次相隔 110 天。'
 });
 })();
