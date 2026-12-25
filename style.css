@@ -79,3 +79,6 @@ button,select,input{font-family:inherit}#guessgrid{scroll-margin-top:76px}.paper
 
 /* 参考文献 */
 .references h2{display:none}.references ol{margin:28px 0 36px;padding-left:1.5em}.references li{margin:22px 0;padding-left:.25em}.references a{color:#60769a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.references a:hover{color:#176c72}
+
+/* 图表说明紧贴图表显示 */
+article .chart-caption{display:block;margin: -16px 0 22px;color:#7a8585;font-size:13px;line-height:1.6;}
