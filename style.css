@@ -73,3 +73,6 @@ button,select,input{font-family:inherit}#guessgrid{scroll-margin-top:76px}.paper
 
 /* 章节图表与叙述之间的阅读留白 */
 .panel, article{margin-top:28px;margin-bottom:36px}.panel .bars,.panel .yeargrid,.panel .timeline,article .stage{margin-top:30px;margin-bottom:30px}.panel>p,article>p{margin-top:22px;margin-bottom:22px}@media(max-width:480px){body{font-size:17px;line-height:1.75}.paper,.panel,article{padding-left:20px;padding-right:20px}}
+
+/* 第三章图表之间不使用装饰横线 */
+#three article::before,#three article::after,#warm article::before,#warm article::after,#wind article::before,#wind article::after{content:none!important;border:0!important;background:none!important}
