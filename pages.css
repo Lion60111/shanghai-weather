@@ -31,3 +31,10 @@ nav>.steps{display:grid;grid-template-columns:repeat(5,1fr);padding:0 10px 6px;g
 @media(prefers-reduced-motion:no-preference){.leaf:not([hidden]){animation:leafIn .32s ease-out}@keyframes leafIn{from{opacity:.4;transform:translateY(12px)}}}
 
 #posterStatus{font-size:14px;color:#155c52}#make:disabled{opacity:.55;cursor:not-allowed}#share{margin:18px 0}#poster{width:100%;max-width:480px;margin:0 auto 15px}#download{display:inline-block;background:#126759;color:white;border-radius:24px;padding:10px 18px}
+/* 图表标题行：去掉重播按钮左侧装饰横线，并与标题上沿对齐 */
+.leaf>article{position:relative}
+.leaf>article .row:first-child:after{display:none!important;content:none!important}
+.leaf>article>.row{position:absolute;top:24px;right:var(--gutter);z-index:2;margin:0;padding:0}
+.leaf>article>.row .repeat{order:0;margin:0}
+.leaf>article>h3{margin-top:0;padding-right:120px}
+@media(max-width:480px){.leaf>article>.row{top:18px;right:20px}.leaf>article>h3{padding-right:100px}}
