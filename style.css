@@ -76,3 +76,6 @@ button,select,input{font-family:inherit}#guessgrid{scroll-margin-top:76px}.paper
 
 /* 第三章图表之间不使用装饰横线 */
 #three article::before,#three article::after,#warm article::before,#warm article::after,#wind article::before,#wind article::after{content:none!important;border:0!important;background:none!important}
+
+/* 参考文献 */
+.references h2{display:none}.references ol{margin:28px 0 36px;padding-left:1.5em}.references li{margin:22px 0;padding-left:.25em}.references a{color:#60769a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.references a:hover{color:#176c72}
